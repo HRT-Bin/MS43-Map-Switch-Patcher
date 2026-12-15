@@ -14,7 +14,9 @@ Same operation / tacho-needle feedback; adapted to the MS43X addresses:
 Correct the checksum afterwards (e.g. with the MS4x tool). Never flash an untested
 file to a car - bench test with a recovery path (bootmode/BDM) is mandatory.
 
-(c) HRT Performance - https://hrtperformance-ulm.de - MIT License
+(c) 2026 HRT Performance - https://hrtperformance-ulm.de
+License: GPL-3.0 with additional terms (attribution) - see LICENSE and NOTICE.md
+Original: https://github.com/HRT-Bin/MS43-Map-Switch-Patcher
 """
 import sys
 import asm166

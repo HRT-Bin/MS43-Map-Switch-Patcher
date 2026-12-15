@@ -8,7 +8,9 @@ Every ECU = one engine with the same interface:
 
 Adding a product = a new engine class + register(). Nothing else.
 
-(c) HRT Performance - https://hrtperformance-ulm.de - MIT License
+(c) 2026 HRT Performance - https://hrtperformance-ulm.de
+License: GPL-3.0 with additional terms (attribution) - see LICENSE and NOTICE.md
+Original: https://github.com/HRT-Bin/MS43-Map-Switch-Patcher
 """
 import os
 import version

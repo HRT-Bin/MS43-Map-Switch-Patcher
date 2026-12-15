@@ -9,7 +9,9 @@ CHANGELOG. The number ends up in:
   - the patched bin            (8-byte stamp 'MSRV' + major(u16) + product + minor)
   - the XDF                    (header + entry MS_release)
 
-(c) HRT Performance - https://hrtperformance-ulm.de - MIT License
+(c) 2026 HRT Performance - https://hrtperformance-ulm.de
+License: GPL-3.0 with additional terms (attribution) - see LICENSE and NOTICE.md
+Original: https://github.com/HRT-Bin/MS43-Map-Switch-Patcher
 """
 MAJOR = 1
 MINOR = 2

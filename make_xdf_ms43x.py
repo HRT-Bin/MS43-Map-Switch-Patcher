@@ -7,7 +7,9 @@
 
    python make_xdf_ms43x.py MS43X_512K.xdf out.xdf
 
-(c) HRT Performance - https://hrtperformance-ulm.de - MIT License
+(c) 2026 HRT Performance - https://hrtperformance-ulm.de
+License: GPL-3.0 with additional terms (attribution) - see LICENSE and NOTICE.md
+Original: https://github.com/HRT-Bin/MS43-Map-Switch-Patcher
 """
 import re, sys
 import build_ms43x as bx

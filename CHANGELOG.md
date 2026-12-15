@@ -2,7 +2,8 @@
 
 ## Open-source release (2026-12-15)
 
-- Published as free and open-source software under the MIT License.
+- Published as free and open-source software under the GPL-3.0 with an
+  attribution term (see NOTICE.md). The first upload was briefly MIT.
 - All text is now in English: the GUI, log messages, code comments and docs.
 - New GUI in the HRT Performance design, with logo, About dialog and a link
   to the website.

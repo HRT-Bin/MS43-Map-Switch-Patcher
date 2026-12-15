@@ -141,9 +141,15 @@ touch at [hrtperformance-ulm.de](https://hrtperformance-ulm.de).
 
 ## License & disclaimer
 
-Released under the [MIT License](LICENSE) - (c) 2026 HRT Performance.
-The base XDFs come from the MS4x community project and keep their original
-authorship.
+Released under the [GNU GPL-3.0](LICENSE) with additional terms, see
+[NOTICE.md](NOTICE.md) - (c) 2026 HRT Performance.
+
+In short: you are free to use, study and modify it. If you fork, modify or
+re-release it, you must publish your **complete source code** under the same
+license, **credit this project** (link to
+https://github.com/HRT-Bin/MS43-Map-Switch-Patcher) and mark your version as
+modified. The base XDFs come from the MS4x community project and keep their
+original authorship.
 
 This software modifies engine control unit firmware. **Use it at your own
 risk.** It is intended for off-road and motorsport use only. You are

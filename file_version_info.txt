@@ -8,7 +8,7 @@ VSVersionInfo(
       StringStruct('FileDescription', 'HRT Performance Map Switch Patcher'),
       StringStruct('FileVersion', '1.2.0.0'),
       StringStruct('InternalName', 'MapSwitch_Patcher'),
-      StringStruct('LegalCopyright', '(c) 2026 HRT Performance - MIT License'),
+      StringStruct('LegalCopyright', '(c) 2026 HRT Performance - GPL-3.0'),
       StringStruct('OriginalFilename', 'MapSwitch_Patcher.exe'),
       StringStruct('ProductName', 'HRT Performance Map Switch'),
       StringStruct('ProductVersion', 'R1.2'),

@@ -9,7 +9,9 @@ Program = list of tuples. First element = mnemonic (upper case),
 Segment base: the code lives in a fixed segment; JMPA/CALLS use 16-bit
 offsets inside that segment (seg_off_base).
 
-(c) HRT Performance - https://hrtperformance-ulm.de - MIT License
+(c) 2026 HRT Performance - https://hrtperformance-ulm.de
+License: GPL-3.0 with additional terms (attribution) - see LICENSE and NOTICE.md
+Original: https://github.com/HRT-Bin/MS43-Map-Switch-Patcher
 """
 
 # byte register nibbles
